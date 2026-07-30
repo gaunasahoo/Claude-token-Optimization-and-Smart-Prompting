@@ -1,4 +1,6 @@
-pasting logs or code, compress them first!
+#pasting logs or code, compress them first!
+#@Author : Goutam Sahoo
+
 import re
 
 def compress(text):
